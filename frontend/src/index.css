@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #111827;
+  --foreground: #f9fafb;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --card: #1f2937;
+  --card-foreground: #f9fafb;
+  --border: #374151;
+  --muted: #374151;
+  --muted-foreground: #9ca3af;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-gray-800/80 backdrop-blur-md border border-gray-700/50 shadow-xl rounded-2xl;
+  }
+  
+  .primary-btn {
+    @apply bg-blue-500 hover:bg-blue-600 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200 active:scale-95 flex items-center justify-center gap-2;
+  }
+  
+  .secondary-btn {
+    @apply bg-gray-700 hover:bg-gray-600 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200 active:scale-95 border border-gray-600 flex items-center justify-center gap-2;
+  }
+  
+  .icon-btn {
+    @apply p-2 rounded-full hover:bg-gray-700 transition-colors duration-200 text-gray-400 hover:text-white flex items-center justify-center;
+  }
+
+  /* Pulse animation for recording */
+  .animate-pulse-fast {
+    animation: pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}

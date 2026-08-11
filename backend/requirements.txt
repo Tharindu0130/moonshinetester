@@ -1,0 +1,7 @@
+fastapi[standard]
+uvicorn
+python-multipart
+moonshine-voice
+soundfile
+ffmpeg-python
+librosa
